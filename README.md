@@ -75,19 +75,19 @@ https://doi.org/10.24432/C5BW33 (CC BY 4.0)
 ## Visualizations
 
 ### 1. Top 10 Countries by Revenue
-![Top 10 Countries by Revenue](./visualizations/01_top10_countries_revenue.png)
+![Top 10 Countries by Revenue](./01_top10_countries_revenue.png)
 
 ### 2. Revenue Distribution
-![Revenue Distribution](./visualizations/02_revenue_distribution.png)
+![Revenue Distribution](./02_revenue_distribution.png)
 
 ### 3. Monthly Sales Trend
-![Monthly Sales Trend](./visualizations/03_monthly_sales_trend.png)
+![Monthly Sales Trend](./03_monthly_sales_trend.png)
 
 ### 4. Top 10 Products by Units Sold
-![Top 10 Products by Units Sold](./visualizations/04_top10_products_units.png)
+![Top 10 Products by Units Sold](./04_top10_products_units.png)
 
 ### 5. Top 10 Products by Revenue
-![Top 10 Products by Revenue](./visualizations/05_top10_products_revenue.png)
+![Top 10 Products by Revenue](./05_top10_products_revenue.png)
 
 ### 6. Country-wise Sales Comparison
-![Country-wise Sales Comparison](./visualizations/06_country_comparison.png)
+![Country-wise Sales Comparison](./06_country_comparison.png)
