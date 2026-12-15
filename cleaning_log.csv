@@ -1,0 +1,7 @@
+step,rows_removed,rows_remaining
+Raw data,0,541909
+Missing essential values,1454,540455
+Cancelled invoices,9288,531167
+Accounting adjustments,3,531164
+Zero or negative quantity,474,530690
+Zero or negative price,587,530103
